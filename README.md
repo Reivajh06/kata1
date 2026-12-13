@@ -161,17 +161,17 @@ git push origin master develop
 
 The kata was repeated three times with the same scope: domain class, `main` and execution. The small variation in each repetition is the figure, as described in [The geometric figures family](#the-geometric-figures-family). Each repetition can be identified in the commit history:
 
-| Repetition | Commits | What was done |
-|---|---|---|
-| Setup | `4a6a8eb` | Project creation: `pom.xml`, `.gitignore` and IntelliJ settings. |
-| 1 | `e72e2e0`, `0a6f446` | `Rectangle` class, then `Kata1` running and testing it. |
-| 2 | `87eb859` | `Rectangle` replaced by `Triangle`, with `Kata1` adapted to it. |
-| 3 | `e194563` | `Triangle` replaced by `Ellipse`, with `Kata1` adapted to it. Final version. |
+| Repetition | Tag | Commits | What was done |
+|---|---|---|---|
+| Setup | — | `4a6a8eb` | Project creation: `pom.xml`, `.gitignore` and IntelliJ settings. |
+| 1 | [`v1.0.0`](https://github.com/Reivajh06/kata1/tree/v1.0.0) | `e72e2e0`, `0a6f446` | `Rectangle` class, then `Kata1` running and testing it. |
+| 2 | [`v2.0.0`](https://github.com/Reivajh06/kata1/tree/v2.0.0) | `87eb859` | `Rectangle` replaced by `Triangle`, with `Kata1` adapted to it. |
+| 3 | [`v3.0.0`](https://github.com/Reivajh06/kata1/tree/v3.0.0) | `e194563` … `HEAD` | `Triangle` replaced by `Ellipse`, with `Kata1` adapted to it. Final version on `master`. |
 
-Any repetition can be run again by checking out its last commit. For example, for `Triangle`:
+Any repetition can be run again by checking out its tag. For example, for `Triangle`:
 
 ```bash
-git checkout 87eb859
+git checkout v2.0.0
 ```
 
 ```bash
