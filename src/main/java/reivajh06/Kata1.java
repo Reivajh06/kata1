@@ -2,7 +2,7 @@ package reivajh06;
 
 public class Kata1 {
 
-	static void main() {
+	public static void main(String[] args) {
 		Ellipse circle = Ellipse.circle(5);
 		System.out.println(circle);
 		System.out.println("Area: %s".formatted(circle.area()));

@@ -30,21 +30,21 @@ Going from one figure to the next changes three things: the attributes needed to
 
 | Tool | Version |
 |---|---|
-| JDK | **25** (the entry point is a `static void main()` without parameters) |
-| Maven | 3.10.0 |
-| IntelliJ IDEA | Project SDK set to JDK 25 |
+| JDK | **21** |
+| Maven | 3.9+ |
+| IntelliJ IDEA | Project SDK set to JDK 21 |
 
 There are no external libraries.
 
 ### JDK configuration
 
-The `pom.xml` compiles for Java 25, so Maven must run on JDK 25. The `Java version` line of this command shows the JDK it is using:
+The `pom.xml` compiles for Java 21, so Maven must run on JDK 21 or newer. The `Java version` line of this command shows the JDK it is using:
 
 ```bash
 mvn -version
 ```
 
-When that line shows another version, `JAVA_HOME` is set to a JDK 25 installation before compiling. In IntelliJ IDEA, the JDK is selected in *File → Project Structure → Project*.
+When that line shows an older version, `JAVA_HOME` is set to a JDK 21 installation before compiling. In IntelliJ IDEA, the JDK is selected in *File → Project Structure → Project*.
 
 ## How to build and run
 
@@ -73,7 +73,7 @@ Perimeter: 48.44210548835644
 ### From IntelliJ IDEA
 
 1. Open the project folder; IntelliJ detects it as a Maven project.
-2. Select a JDK 25 SDK in *File → Project Structure → Project*.
+2. Select a JDK 21 SDK in *File → Project Structure → Project*.
 3. Run `src/main/java/reivajh06/Kata1.java` with the ▶ icon next to `main`.
 
 ## Project structure
@@ -217,16 +217,10 @@ The build finished with `BUILD SUCCESS` and the program printed the expected out
 [INFO] BUILD SUCCESS
 ```
 
-Both branches were checked on the remote, and they point to the same final commit:
+Both branches (`master` and `develop`) were checked on the remote and kept synchronized after integrating the final changes:
 
 ```bash
 git ls-remote origin
-```
-
-```
-e19456364d3d9c15be561a7007b82dacc5b188dd	HEAD
-e19456364d3d9c15be561a7007b82dacc5b188dd	refs/heads/develop
-e19456364d3d9c15be561a7007b82dacc5b188dd	refs/heads/master
 ```
 
 The use of the debugger and the refactoring are shown in the [explanatory video](https://VIDEO-LINK).
