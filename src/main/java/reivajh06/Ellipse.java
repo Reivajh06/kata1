@@ -6,35 +6,35 @@ public class Ellipse {
 		return new Ellipse(radius, radius);
 	}
 
-	private final double hRadius;
-	private final double vRadius;
+	private final double horizontalRadius;
+	private final double verticalRadius;
 
 	public Ellipse(double horizontalRadius, double verticalRadius) {
-		this.hRadius = horizontalRadius;
-		this.vRadius = verticalRadius;
+		this.horizontalRadius = horizontalRadius;
+		this.verticalRadius = verticalRadius;
 	}
 
 	public double hRadius() {
-		return hRadius;
+		return horizontalRadius;
 	}
 
 	public double vRadius() {
-		return vRadius;
+		return verticalRadius;
 	}
 
 	public double area() {
-		return Math.PI * hRadius * vRadius;
+		return Math.PI * horizontalRadius * verticalRadius;
 	}
 
 	public double perimeter() {
-		return Math.PI * (3 * (hRadius + vRadius) - Math.sqrt((3 * hRadius + vRadius) * (hRadius + 3 * vRadius)));
+		return Math.PI * (3 * (horizontalRadius + verticalRadius) - Math.sqrt((3 * horizontalRadius + verticalRadius) * (horizontalRadius + 3 * verticalRadius)));
 	}
 
 	@Override
 	public String toString() {
 		return "Ellipse{" +
-				"Horizontal radius=" + hRadius +
-				", Vertical radius=" + vRadius +
+				"Horizontal radius=" + horizontalRadius +
+				", Vertical radius=" + verticalRadius +
 				'}';
 	}
 }
