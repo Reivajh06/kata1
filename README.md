@@ -223,4 +223,4 @@ Both branches (`master` and `develop`) were checked on the remote and kept synch
 git ls-remote origin
 ```
 
-The use of the debugger and the refactoring are shown in the [explanatory video](https://youtu.be/KmYdD27kRIkK).
+The use of the debugger and the refactoring are shown in the [explanatory video](https://youtu.be/KmYdD27kRIk).
